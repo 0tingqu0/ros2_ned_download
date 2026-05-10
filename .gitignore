@@ -1,0 +1,4 @@
+# No build artifacts
+*.swp
+*~
+.DS_Store
